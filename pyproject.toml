@@ -1,0 +1,6 @@
+[project]
+name = "cerebral-gateway"
+version = "0.1.0"
+description = "Cerebral Gateway — 零信任思维网关。在 Agent 与大模型之间插入确定性拦截层，物理上切断大模型的捷径与幻觉通道。"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.0", "pyyaml>=6.0"]
